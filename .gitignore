@@ -81,3 +81,12 @@ memory/test_credentials.md
 # Mobile development
 android-sdk/afinity_repo/.git/objects/pack/pack-06c5c3423de64e27c1e16619c5a16d2d68cb5129.pack
 afinity_repo/.git/objects/pack/pack-06c5c3423de64e27c1e16619c5a16d2d68cb5129.pack
+-e 
+# Environment and credential files
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+.credentials
