@@ -48,8 +48,11 @@ backend logic (forms, auth, routing, API calls must remain intact).
 - `/login` — luxury split screen ✅
 - `/home` — dashboard with gold-accent stat cards ✅
 - `/ai_form` — AI calling campaign form ✅
+- `/client` (Tenant) — refined table + charcoal CTA ✅
+- `/assistant_list` — polished empty state with gold robot ✅
 - Django `python manage.py check` — passes ✅
 - Login flow works (admin / admin123 seeded for preview only) ✅
+- CSS load order: legacy `style.css` → `afinity-theme.css` so the theme wins all overrides ✅
 
 ## Preserved functionality
 - All `form` action URLs, `name` attributes, `id`s, `{% csrf_token %}`, `{% url %}`
